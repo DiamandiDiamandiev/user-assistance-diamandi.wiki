@@ -10,3 +10,5 @@ Here stays the documentation
 |Reference|Here is to provide additional information for helping doing the task|
 
 ![Metallica's 4th Album - ...And Justice For All](https://github.com/DiamandiDiamandiev/user-assistance-diamandi/blob/main/112791ec87575023b1298456b18881af.jpg)
+
+[...And Justice For All](https://en.wikipedia.org/wiki/...And_Justice_for_All_(album))
