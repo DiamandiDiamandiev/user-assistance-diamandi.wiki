@@ -8,3 +8,5 @@ Here stays the documentation
 |Concept|Here we put the gist of the task or in other words 'What's the aim ?'|
 |Task|Here we provide the infromation of how to do the job 'How to do it ?'|
 |Reference|Here is to provide additional information for helping doing the task|
+
+![Metallica's 4th Album - ...And Justice For All](https://github.com/DiamandiDiamandiev/user-assistance-diamandi/blob/main/112791ec87575023b1298456b18881af.jpg)
