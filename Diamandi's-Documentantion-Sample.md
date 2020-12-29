@@ -1,3 +1,10 @@
+# Table of Contents
+1. [Title](#Title-of-my-document)
+2. [..And Justice For All](#sub-title)
+
+
+
+
 # Title of my document
 ## Sub-title
 Here stays the documentation
